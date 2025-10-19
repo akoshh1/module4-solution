@@ -1,0 +1,41 @@
+body {
+  font-family: 'Helvetica', sans-serif;
+}
+
+#header-nav {
+  background-color: #f8b400;
+  border: none;
+  border-radius: 0;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.panel-footer {
+  margin-top: 30px;
+  background-color: #f8b400;
+  color: white;
+  padding: 10px;
+}
+
+.category-tile {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin: 10px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.category-tile:hover {
+  background-color: #ffe9b5;
+}
+
+.menu-item {
+  border-bottom: 1px solid #ccc;
+  padding: 10px;
+}
